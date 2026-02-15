@@ -1,0 +1,10 @@
+# Don't commit gem5 build or run outputs
+outputs/
+**/outputs/
+build/
+m5out/
+
+# Don't commit binaries
+*.o
+*.out
+daxpy_pthreads*
